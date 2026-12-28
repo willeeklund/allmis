@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27T15:34:26+01:00",
+  "updated": "2026-12-28T18:48:30+01:00",
   "source": "https://www.ikgota.se/ikgota/dokument#folder=73449",
   "coverage": {
     "from": "2026-12-21",
-    "to": "2027-01-03"
+    "to": "2027-01-10"
   },
   "sessions": [
     {
@@ -32,8 +32,8 @@
     },
     {
       "date": "2026-12-28",
-      "start": "11:00",
-      "end": "14:00",
+      "start": "09:30",
+      "end": "15:00",
       "hall": "HCL Arena",
       "note": "",
       "kind": "allmis"
@@ -48,14 +48,6 @@
     },
     {
       "date": "2026-12-29",
-      "start": "11:00",
-      "end": "14:00",
-      "hall": "HCL Arena",
-      "note": "",
-      "kind": "allmis"
-    },
-    {
-      "date": "2026-12-29",
       "start": "15:00",
       "end": "16:00",
       "hall": "HCL Arena",
@@ -64,8 +56,8 @@
     },
     {
       "date": "2026-12-30",
-      "start": "11:00",
-      "end": "14:00",
+      "start": "08:00",
+      "end": "15:00",
       "hall": "HCL Arena",
       "note": "",
       "kind": "allmis"
@@ -77,6 +69,14 @@
       "hall": "HCL Arena",
       "note": "",
       "kind": "open-ice"
+    },
+    {
+      "date": "2026-12-31",
+      "start": "08:00",
+      "end": "18:00",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
     },
     {
       "date": "2027-01-02",
@@ -90,6 +90,54 @@
       "date": "2027-01-03",
       "start": "12:00",
       "end": "14:00",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
+    },
+    {
+      "date": "2027-01-04",
+      "start": "11:00",
+      "end": "11:30",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
+    },
+    {
+      "date": "2027-01-05",
+      "start": "11:00",
+      "end": "11:30",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
+    },
+    {
+      "date": "2027-01-06",
+      "start": "11:00",
+      "end": "11:30",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
+    },
+    {
+      "date": "2027-01-07",
+      "start": "08:00",
+      "end": "08:30",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
+    },
+    {
+      "date": "2027-01-08",
+      "start": "10:00",
+      "end": "10:30",
+      "hall": "HCL Arena",
+      "note": "",
+      "kind": "allmis"
+    },
+    {
+      "date": "2027-01-10",
+      "start": "12:00",
+      "end": "12:30",
       "hall": "HCL Arena",
       "note": "",
       "kind": "allmis"
